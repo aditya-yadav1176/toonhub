@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --font-anton: "Anton", sans-serif;
+}
+
+.bg-noise {
+  background-size: 200px 200px;
+  background-repeat: repeat;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.08'/%3E%3C/svg%3E");
+}
+
+@keyframes jump-in {
+  0% { 
+    transform: translateY(150px); 
+    opacity: 0; 
+  }
+  100% { 
+    transform: translateY(0); 
+    opacity: 1; 
+  }
+}
+
+@keyframes float-up {
+  0%, 100% { 
+    transform: translateY(0); 
+  }
+  50% { 
+    transform: translateY(-15px); 
+  }
+}
+
+@keyframes float-down {
+  0%, 100% { 
+    transform: translateY(0); 
+  }
+  50% { 
+    transform: translateY(15px); 
+  }
+}
+
+.figure-animate-up {
+  animation: 
+    jump-in 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards,
+    float-up 4s ease-in-out 0.8s infinite;
+}
+
+.figure-animate-down {
+  animation: 
+    jump-in 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards,
+    float-down 4s ease-in-out 0.8s infinite;
+}
