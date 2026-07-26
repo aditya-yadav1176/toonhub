@@ -15,8 +15,8 @@ An interactive, stunning 3D art figurine showcase built with **React 19**, **Typ
 
 ## 🔗 Live Demo
 
-> **[View Live Demo on GitHub Pages](https://your-username.github.io/your-repo-name/)**  
-> *(Replace `your-username` and `your-repo-name` with your GitHub username and repository name after deployment)*
+> **[View Live Demo on GitHub Pages](https://aditya-yadav1176.github.io/toonhub/)**  
+> 🌟 *Experience the interactive 3D figurine carousel live in your browser!*
 
 ---
 
@@ -54,8 +54,8 @@ An interactive, stunning 3D art figurine showcase built with **React 19**, **Typ
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/aditya-yadav1176/toonhub.git
+cd toonhub
 npm install
 ```
 
@@ -88,13 +88,13 @@ This project is pre-configured for seamless deployment to **GitHub Pages**. Rela
    git add .
    git commit -m "Initial commit"
    git branch -M main
-   git remote add origin https://github.com/your-username/your-repo-name.git
+   git remote add origin https://github.com/aditya-yadav1176/toonhub.git
    git push -u origin main
    ```
 2. Open your GitHub repository in your browser and navigate to **Settings** > **Pages**.
 3. Under **Build and deployment** > **Source**, select **GitHub Actions**.
 4. That's it! Every time you push to the `main` branch, GitHub Actions will automatically build and publish your site. Your site will be live at:  
-   `https://your-username.github.io/your-repo-name/`
+   `https://aditya-yadav1176.github.io/toonhub/`
 
 ---
 
